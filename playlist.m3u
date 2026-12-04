@@ -1635,11 +1635,11 @@ http://localhost/ch/531930_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/531914_
-#EXTINF:-1 tvg-id="575526" tvg-name="NL┃ VIAPLAY F1 QATAR 1STE VRIJE TRAINING HERHALINGEN" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY F1 REPLAY",NL┃ VIAPLAY F1 QATAR 1STE VRIJE TRAINING HERHALINGEN
+#EXTINF:-1 tvg-id="575526" tvg-name="NL┃ VIAPLAY F1 ABU DHABI 1STE VRIJE TRAINING HERHALINGEN" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY F1 REPLAY",NL┃ VIAPLAY F1 ABU DHABI 1STE VRIJE TRAINING HERHALINGEN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/575526_
-#EXTINF:-1 tvg-id="575525" tvg-name="NL┃ VIAPLAY F1 QATAR 2DE VRIJE TRAINING HERHALINGEN / SPRINTRACE KWALIFICATIE HERHALINGEN" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY F1 REPLAY",NL┃ VIAPLAY F1 QATAR 2DE VRIJE TRAINING HERHALINGEN / SPRINTRACE KWALIFICATIE HERHALINGEN
+#EXTINF:-1 tvg-id="575525" tvg-name="NL┃ VIAPLAY F1 ABU DHABI 2DE VRIJE TRAINING HERHALINGEN / SPRINTRACE KWALIFICATIE HERHALINGEN" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY F1 REPLAY",NL┃ VIAPLAY F1 ABU DHABI 2DE VRIJE TRAINING HERHALINGEN / SPRINTRACE KWALIFICATIE HERHALINGEN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/575525_
@@ -7135,7 +7135,7 @@ http://localhost/ch/2455418_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141382_
-#EXTINF:-1 tvg-id="1141417" tvg-name="LIVE EVENT 01 - 8:30am ONE Friday Fights 181 Petsangwan v Jomhod" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 01 - 8:30am ONE Friday Fights 181 Petsangwan v Jomhod
+#EXTINF:-1 tvg-id="1141417" tvg-name="LIVE EVENT 01 - NO EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 01 - NO EVENT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141417_
@@ -7175,7 +7175,7 @@ http://localhost/ch/1141409_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141408_
-#EXTINF:-1 tvg-id="1141407" tvg-name="LIVE EVENT 11 - 10:45am Snowball Derby Five Flags" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 11 - 10:45am Snowball Derby Five Flags
+#EXTINF:-1 tvg-id="1141407" tvg-name="LIVE EVENT 11 - 6pm Snowball Derby Five Flags" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 11 - 6pm Snowball Derby Five Flags
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141407_
@@ -7183,7 +7183,7 @@ http://localhost/ch/1141407_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141406_
-#EXTINF:-1 tvg-id="1141405" tvg-name="LIVE EVENT 13 - NO EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 13 - NO EVENT
+#EXTINF:-1 tvg-id="1141405" tvg-name="LIVE EVENT 13 - 2pm Russ v Kirky" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ PAY PER VIEW",LIVE EVENT 13 - 2pm Russ v Kirky
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141405_
@@ -7271,23 +7271,23 @@ http://localhost/ch/1141385_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141384_
-#EXTINF:-1 tvg-id="181569" tvg-name="UFC 00 : CAGE WARRIORS 215 PRELIMS start:2026-11-28 18:55:00 stop:2026-11-28 20:30:00" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ UFC PPV",UFC 00 : CAGE WARRIORS 215 PRELIMS start:2026-11-28 18:55:00 stop:2026-11-28 20:30:00
+#EXTINF:-1 tvg-id="181569" tvg-name="UFC 00 :  UFC FIGHT NIGHT PREVIEW SHOW: ADESANYA VS MAGOMEDOV start:2026-12-04 13:55:00 stop:2026-12-04 15:00:00" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ UFC PPV",UFC 00 :  UFC FIGHT NIGHT PREVIEW SHOW: ADESANYA VS MAGOMEDOV start:2026-12-04 13:55:00 stop:2026-12-04 15:00:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/181569_
-#EXTINF:-1 tvg-id="181568" tvg-name="UFC 01 : CAGE WARRIORS 215: DAVIES VS VUCENIC start:2026-11-28 21:25:00 stop:2026-11-29 02:30:00" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ UFC PPV",UFC 01 : CAGE WARRIORS 215: DAVIES VS VUCENIC start:2026-11-28 21:25:00 stop:2026-11-29 02:30:00
+#EXTINF:-1 tvg-id="181568" tvg-name="UFC 01 : BUDO SENTO CHAMPIONSHIP 38 start:2026-12-05 01:55:00 stop:2026-12-05 07:00:00" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ UFC PPV",UFC 01 : BUDO SENTO CHAMPIONSHIP 38 start:2026-12-05 01:55:00 stop:2026-12-05 07:00:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/181568_
-#EXTINF:-1 tvg-id="181567" tvg-name="UFC 02 : (ESPAÑOL) MMA MEXICO 10 start:2026-11-29 03:55:00 stop:2026-11-29 09:00:00" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ UFC PPV",UFC 02 : (ESPAÑOL) MMA MEXICO 10 start:2026-11-29 03:55:00 stop:2026-11-29 09:00:00
+#EXTINF:-1 tvg-id="181567" tvg-name="UFC 02 : BUDO SENTO CHAMPIONSHIP 38 start:2026-12-05 01:55:00 stop:2026-12-05 07:00:00" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ UFC PPV",UFC 02 : BUDO SENTO CHAMPIONSHIP 38 start:2026-12-05 01:55:00 stop:2026-12-05 07:00:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/181567_
-#EXTINF:-1 tvg-id="1141607" tvg-name="UFC 03 : MMA MEXICO 10 start:2026-11-29 03:55:00 stop:2026-11-29 09:00:00" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ UFC PPV",UFC 03 : MMA MEXICO 10 start:2026-11-29 03:55:00 stop:2026-11-29 09:00:00
+#EXTINF:-1 tvg-id="1141607" tvg-name="UFC 03 : TUFF-N-UFF 159 start:2026-12-05 03:55:00 stop:2026-12-05 09:00:00" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ UFC PPV",UFC 03 : TUFF-N-UFF 159 start:2026-12-05 03:55:00 stop:2026-12-05 09:00:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141607_
-#EXTINF:-1 tvg-id="1141606" tvg-name="UFC event: 4 name: UFC QATAR: POST-FIGHT PRESS CONFERENCE start:2026-11-21 22:10:00 stop:2026-11-21 23:15:00" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ UFC PPV",UFC event: 4 name: UFC QATAR: POST-FIGHT PRESS CONFERENCE start:2026-11-21 22:10:00 stop:2026-11-21 23:15:00
+#EXTINF:-1 tvg-id="1141606" tvg-name="UFC 04 :" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" group-title="PPV┃ UFC PPV",UFC 04 :
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1141606_
@@ -7503,27 +7503,27 @@ http://localhost/ch/1972846_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1972847_
-#EXTINF:-1 tvg-id="1972796" tvg-name="Melzer, Jürgen vs Baghdatis, Marcos @ Dec 3 19:00 PM - Ischgl Trophy :Tennis  01" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Melzer, Jürgen vs Baghdatis, Marcos @ Dec 3 19:00 PM - Ischgl Trophy :Tennis  01
+#EXTINF:-1 tvg-id="1972796" tvg-name="Thiem, Dominic vs Fognini, Fabio @ Dec 4 19:00 PM - Ischgl Trophy :Tennis  01" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Thiem, Dominic vs Fognini, Fabio @ Dec 4 19:00 PM - Ischgl Trophy :Tennis  01
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1972796_
-#EXTINF:-1 tvg-id="1972797" tvg-name="Kohlschreiber, Philipp vs Koubek, Stefan @ Dec 3 19:30 PM - Ischgl Trophy :Tennis  02" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Kohlschreiber, Philipp vs Koubek, Stefan @ Dec 3 19:30 PM - Ischgl Trophy :Tennis  02
+#EXTINF:-1 tvg-id="1972797" tvg-name="Kohlschreiber, Philipp vs Baghdatis, Marcos @ Dec 4 19:30 PM - Ischgl Trophy :Tennis  02" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Kohlschreiber, Philipp vs Baghdatis, Marcos @ Dec 4 19:30 PM - Ischgl Trophy :Tennis  02
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1972797_
-#EXTINF:-1 tvg-id="1972798" tvg-name="Johansson, Thomas vs Melzer, Jürgen @ Dec 3 20:00 PM - Ischgl Trophy :Tennis  03" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Johansson, Thomas vs Melzer, Jürgen @ Dec 3 20:00 PM - Ischgl Trophy :Tennis  03
+#EXTINF:-1 tvg-id="1972798" tvg-name="TBD vs TBD @ Dec 4 20:00 PM - Ischgl Trophy :Tennis  03" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",TBD vs TBD @ Dec 4 20:00 PM - Ischgl Trophy :Tennis  03
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1972798_
-#EXTINF:-1 tvg-id="1972799" tvg-name="Fognini, Fabio vs Koubek, Stefan @ Dec 3 20:30 PM - Ischgl Trophy :Tennis  04" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Fognini, Fabio vs Koubek, Stefan @ Dec 3 20:30 PM - Ischgl Trophy :Tennis  04
+#EXTINF:-1 tvg-id="1972799" tvg-name="Johansson T, Koubek S vs Melzer J, Haas T @ Dec 4 20:30 PM - Ischgl Trophy :Tennis  04" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Johansson T, Koubek S vs Melzer J, Haas T @ Dec 4 20:30 PM - Ischgl Trophy :Tennis  04
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1972799_
-#EXTINF:-1 tvg-id="1972800" tvg-name="Haas, Tommy vs Kohlschreiber, Philipp @ Dec 3 21:00 PM - Ischgl Trophy :Tennis  05" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Haas, Tommy vs Kohlschreiber, Philipp @ Dec 3 21:00 PM - Ischgl Trophy :Tennis  05
+#EXTINF:-1 tvg-id="1972800" tvg-name=":Tennis  05" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",:Tennis  05
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1972800_
-#EXTINF:-1 tvg-id="1972801" tvg-name="Thiem, Dominic vs Baghdatis, Marcos @ Dec 3 21:30 PM - Ischgl Trophy :Tennis  06" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",Thiem, Dominic vs Baghdatis, Marcos @ Dec 3 21:30 PM - Ischgl Trophy :Tennis  06
+#EXTINF:-1 tvg-id="1972801" tvg-name=":Tennis  06" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="PPV┃ TENNIS PPV",:Tennis  06
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1972801_
@@ -19095,7 +19095,7 @@ http://localhost/ch/1312989_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1313081_
-#EXTINF:-1 tvg-id="1313084" tvg-name="Live Football 01 : Kosovo v Israel 14:00 pm" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png" group-title="UK┃ LIVE FOOTBALL",Live Football 01 : Kosovo v Israel 14:00 pm
+#EXTINF:-1 tvg-id="1313084" tvg-name="Live Football 01 : Wimborne v Bradford 7:30pm uk" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png" group-title="UK┃ LIVE FOOTBALL",Live Football 01 : Wimborne v Bradford 7:30pm uk
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1313084_
@@ -24479,7 +24479,7 @@ http://localhost/ch/941581_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/941580_
-#EXTINF:-1 tvg-id="1987629" tvg-name="D+ FR 01|  NCAA Women's Volleyball - Cal Poly vs. #3 Oregon (First Round) (2026-12-04 02:50:00)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b93b4653a9de80e1.png" group-title="FR┃ DISNEY+ SPORT PPV",D+ FR 01|  NCAA Women's Volleyball - Cal Poly vs. #3 Oregon (First Round) (2026-12-04 02:50:00)
+#EXTINF:-1 tvg-id="1987629" tvg-name="D+ FR 01|  NCAA Women's Volleyball - Cal State San Bernardino vs. Wayne State College (NE) (Semifinal #1) (2026-12-04 21:50:00)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b93b4653a9de80e1.png" group-title="FR┃ DISNEY+ SPORT PPV",D+ FR 01|  NCAA Women's Volleyball - Cal State San Bernardino vs. Wayne State College (NE) (Semifinal #1) (2026-12-04 21:50:00)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1987629_
@@ -41723,15 +41723,15 @@ http://localhost/ch/1365359_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1365360_
-#EXTINF:-1 tvg-id="1118739" tvg-name="Miami Heat vs Washington Wizards @ Dec 3 7:30 PM :NBA  01" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Miami Heat vs Washington Wizards @ Dec 3 7:30 PM :NBA  01
+#EXTINF:-1 tvg-id="1118739" tvg-name="Atlanta Hawks vs Philadelphia 76ers @ Dec 4 7:00 PM :NBA  01" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Atlanta Hawks vs Philadelphia 76ers @ Dec 4 7:00 PM :NBA  01
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118739_
-#EXTINF:-1 tvg-id="1118740" tvg-name="Chicago Bulls vs Cleveland Cavaliers @ Dec 3 8:00 PM :NBA  02" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Chicago Bulls vs Cleveland Cavaliers @ Dec 3 8:00 PM :NBA  02
+#EXTINF:-1 tvg-id="1118740" tvg-name="Dallas Mavericks vs San Antonio Spurs @ Dec 4 9:30 PM :NBA  02" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Dallas Mavericks vs San Antonio Spurs @ Dec 4 9:30 PM :NBA  02
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118740_
-#EXTINF:-1 tvg-id="1118741" tvg-name="Portland Trail Blazers vs Utah Jazz @ Dec 3 10:00 PM :NBA  03" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Portland Trail Blazers vs Utah Jazz @ Dec 3 10:00 PM :NBA  03
+#EXTINF:-1 tvg-id="1118741" tvg-name=":NBA  03" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  03
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1118741_
