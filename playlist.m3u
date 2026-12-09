@@ -24483,7 +24483,7 @@ http://localhost/ch/941581_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/941580_
-#EXTINF:-1 tvg-id="1987629" tvg-name="D+ FR 01|  L'Équipe du soir (2026-12-08 21:50:00)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b93b4653a9de80e1.png" group-title="FR┃ DISNEY+ SPORT PPV",D+ FR 01|  L'Équipe du soir (2026-12-08 21:50:00)
+#EXTINF:-1 tvg-id="1987629" tvg-name="D+ FR 01|  L'Équipe du soir (2026-12-10 22:00:00)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b93b4653a9de80e1.png" group-title="FR┃ DISNEY+ SPORT PPV",D+ FR 01|  L'Équipe du soir (2026-12-10 22:00:00)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1987629_
@@ -61499,10 +61499,6 @@ http://localhost/ch/1724381_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1724382_
-#EXTINF:-1 tvg-id="1724383" tvg-name="PL┃ REMONTY TV HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_116ab1babaac362e.png" group-title="PL┃ OGÓLNE",PL┃ REMONTY TV HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1724383_
 #EXTINF:-1 tvg-id="1724384" tvg-name="PL┃ TLC HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ece52c0b6690b2ae.png" group-title="PL┃ OGÓLNE",PL┃ TLC HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
@@ -61591,10 +61587,6 @@ http://localhost/ch/1724398_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1724389_
-#EXTINF:-1 tvg-id="1724399" tvg-name="PL┃ EWTN POLSKA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_47fd3ebffa3416d3.png" group-title="PL┃ OGÓLNE",PL┃ EWTN POLSKA HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1724399_
 #EXTINF:-1 tvg-id="1724400" tvg-name="PL┃ CTV - DLA CIEBIE HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4c2b2e7491ad3acb.png" group-title="PL┃ OGÓLNE",PL┃ CTV - DLA CIEBIE HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
@@ -61667,10 +61659,6 @@ http://localhost/ch/1563289_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1724402_
-#EXTINF:-1 tvg-id="1724403" tvg-name="PL┃ SUPER EXPRESS TV HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_8a70cbdc727272da.png" group-title="PL┃ INFORMACJE",PL┃ SUPER EXPRESS TV HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1724403_
 #EXTINF:-1 tvg-id="1724404" tvg-name="PL┃ NEWS 24 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1bf8a52f57e7566c.png" group-title="PL┃ INFORMACJE",PL┃ NEWS 24 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
@@ -61683,14 +61671,6 @@ http://localhost/ch/1724405_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1724406_
-#EXTINF:-1 tvg-id="1724407" tvg-name="PL┃ SEJM RP HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_4d9276ea84620931.png" group-title="PL┃ INFORMACJE",PL┃ SEJM RP HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1724407_
-#EXTINF:-1 tvg-id="1724408" tvg-name="PL┃ TVP PARLAMENT - SENAT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_c5c5cd2a4bc90a18.png" group-title="PL┃ INFORMACJE",PL┃ TVP PARLAMENT - SENAT HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1724408_
 #EXTINF:-1 tvg-id="1728810" tvg-name="PL┃ CANAL+ PREMIUM FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3d8dcd7cb321965.png" group-title="PL┃ FILMOWE",PL┃ CANAL+ PREMIUM FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
@@ -61935,18 +61915,10 @@ http://localhost/ch/1728867_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1728874_
-#EXTINF:-1 tvg-id="1728877" tvg-name="PL┃ TOP MOVIES POLSKA FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_27cab6c13b97cbb4.png" group-title="PL┃ FILMOWE",PL┃ TOP MOVIES POLSKA FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1728877_
 #EXTINF:-1 tvg-id="1728869" tvg-name="PL┃ TVP SERIALE FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_816e458cb3dbf0d0.png" group-title="PL┃ FILMOWE",PL┃ TVP SERIALE FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1728869_
-#EXTINF:-1 tvg-id="1728876" tvg-name="PL┃ VIDOCTV FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9040964a6a446082.png" group-title="PL┃ FILMOWE",PL┃ VIDOCTV FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1728876_
 #EXTINF:-1 tvg-id="1728873" tvg-name="PL┃ BOLLYWOOD FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_47d158281986f313.png" group-title="PL┃ FILMOWE",PL┃ BOLLYWOOD FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
@@ -61971,18 +61943,6 @@ http://localhost/ch/1728884_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1728885_
-#EXTINF:-1 tvg-id="1728886" tvg-name="PL┃ POLSAT VOD 206 - MROCZNY DOM FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f14b4dc6c89ff0c9.png" group-title="PL┃ FILMOWE",PL┃ POLSAT VOD 206 - MROCZNY DOM FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1728886_
-#EXTINF:-1 tvg-id="1728879" tvg-name="PL┃ BJGTJME DARMOWE FILMY FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fc2d8f5ac3a062c7.png" group-title="PL┃ FILMOWE",PL┃ BJGTJME DARMOWE FILMY FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1728879_
-#EXTINF:-1 tvg-id="1728878" tvg-name="PL┃ GRJNGO WESTERNY FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9d1c0905c0c5893f.png" group-title="PL┃ FILMOWE",PL┃ GRJNGO WESTERNY FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1728878_
 #EXTINF:-1 tvg-id="1728880" tvg-name="PL┃ KAPITAN BOMBA FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_375f73881a107600.png" group-title="PL┃ FILMOWE",PL┃ KAPITAN BOMBA FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
@@ -62131,14 +62091,6 @@ http://localhost/ch/1728928_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1728927_
-#EXTINF:-1 tvg-id="1728930" tvg-name="PL┃ MOCONOMY FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c47ab5bc870fae45.png" group-title="PL┃ TEMATYCZNE",PL┃ MOCONOMY FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1728930_
-#EXTINF:-1 tvg-id="1728932" tvg-name="PL┃ ROYAL WORLD TV FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ad195021d040df6d.png" group-title="PL┃ TEMATYCZNE",PL┃ ROYAL WORLD TV FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1728932_
 #EXTINF:-1 tvg-id="1728931" tvg-name="PL┃ STUDIOMED TV FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1eff645a86934c3b.png" group-title="PL┃ TEMATYCZNE",PL┃ STUDIOMED TV FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
@@ -62195,10 +62147,6 @@ http://localhost/ch/1728947_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1728953_
-#EXTINF:-1 tvg-id="1728954" tvg-name="PL┃ BABY TV PL FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_abcb22f205a8450d.png" group-title="PL┃ DLA DZIECI",PL┃ BABY TV PL FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1728954_
 #EXTINF:-1 tvg-id="1728940" tvg-name="PL┃ BBC CBEEBIES FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_becf3bcc4e476a50.png" group-title="PL┃ DLA DZIECI",PL┃ BBC CBEEBIES FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
@@ -62219,10 +62167,6 @@ http://localhost/ch/1728963_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1728957_
-#EXTINF:-1 tvg-id="1728965" tvg-name="PL┃ BOBASY TV FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c3f356ba9695f9f5.png" group-title="PL┃ DLA DZIECI",PL┃ BOBASY TV FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1728965_
 #EXTINF:-1 tvg-id="1728958" tvg-name="PL┃ DA VINCI FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5118b775543629c2.png" group-title="PL┃ DLA DZIECI",PL┃ DA VINCI FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
@@ -62231,10 +62175,6 @@ http://localhost/ch/1728958_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1728959_
-#EXTINF:-1 tvg-id="1728960" tvg-name="PL┃ DUCK TV PLUS FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6fd86f6a5fab472d.png" group-title="PL┃ DLA DZIECI",PL┃ DUCK TV PLUS FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1728960_
 #EXTINF:-1 tvg-id="1728942" tvg-name="PL┃ MINIMINI+ FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_93127a3fecad7a31.png" group-title="PL┃ DLA DZIECI",PL┃ MINIMINI+ FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
@@ -62499,10 +62439,6 @@ http://localhost/ch/1729192_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1729193_
-#EXTINF:-1 tvg-id="1729198" tvg-name="PL┃ FIGHTKLUB FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ef759b785bba171d.png" group-title="PL┃ POLSAT SPORT",PL┃ FIGHTKLUB FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729198_
 #EXTINF:-1 tvg-id="1729199" tvg-name="PL┃ FIGHTKLUB HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ef759b785bba171d.png" group-title="PL┃ POLSAT SPORT",PL┃ FIGHTKLUB HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
@@ -62539,10 +62475,6 @@ http://localhost/ch/1729205_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1729202_
-#EXTINF:-1 tvg-id="1729203" tvg-name="PL┃ E-SPORT FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b617875c053d0264.png" group-title="PL┃ POLSAT SPORT",PL┃ E-SPORT FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729203_
 #EXTINF:-1 tvg-id="1729204" tvg-name="PL┃ X-SPORT FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8b4fa0e39e553372.png" group-title="PL┃ POLSAT SPORT",PL┃ X-SPORT FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
@@ -62595,122 +62527,10 @@ http://localhost/ch/1729231_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1729232_
-#EXTINF:-1 tvg-id="1729249" tvg-name="PL┃ TVN BRZYDULA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e8af6c580112488a.png" group-title="PL┃ TVN PLAYER",PL┃ TVN BRZYDULA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729249_
-#EXTINF:-1 tvg-id="1729248" tvg-name="PL┃ TVN CZAS NA ŚLUB" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_71e38f68677f0ff0.png" group-title="PL┃ TVN PLAYER",PL┃ TVN CZAS NA ŚLUB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729248_
-#EXTINF:-1 tvg-id="1729251" tvg-name="PL┃ TVN KULINARNE PODRÓZE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_84fb184ae1658c61.png" group-title="PL┃ TVN PLAYER",PL┃ TVN KULINARNE PODRÓZE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729251_
-#EXTINF:-1 tvg-id="1729252" tvg-name="PL┃ TVN KULTOWE SERIALE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f61e83477199e42d.png" group-title="PL┃ TVN PLAYER",PL┃ TVN KULTOWE SERIALE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729252_
-#EXTINF:-1 tvg-id="1729250" tvg-name="PL┃ TVN MAM TALENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1352167b2cd030cf.png" group-title="PL┃ TVN PLAYER",PL┃ TVN MAM TALENT
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729250_
-#EXTINF:-1 tvg-id="1729253" tvg-name="PL┃ TVN MILIONERZY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9cedcb4c30396a04.png" group-title="PL┃ TVN PLAYER",PL┃ TVN MILIONERZY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729253_
-#EXTINF:-1 tvg-id="1729254" tvg-name="PL┃ TVN MOMENTY PRAWDY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_86c1adab63d08a30.png" group-title="PL┃ TVN PLAYER",PL┃ TVN MOMENTY PRAWDY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729254_
-#EXTINF:-1 tvg-id="1729255" tvg-name="PL┃ TVN MOTO" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_73970020bf613743.png" group-title="PL┃ TVN PLAYER",PL┃ TVN MOTO
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729255_
-#EXTINF:-1 tvg-id="1729256" tvg-name="PL┃ TVN PATROL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f19b339dd6a7a7a4.png" group-title="PL┃ TVN PLAYER",PL┃ TVN PATROL
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729256_
-#EXTINF:-1 tvg-id="1729257" tvg-name="PL┃ TVN PORA NA SHOW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ea48937e612830c7.png" group-title="PL┃ TVN PLAYER",PL┃ TVN PORA NA SHOW
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729257_
-#EXTINF:-1 tvg-id="1729258" tvg-name="PL┃ TVN PRAWO I ZYCIE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a37d7d54a38b4b4e.png" group-title="PL┃ TVN PLAYER",PL┃ TVN PRAWO I ZYCIE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729258_
-#EXTINF:-1 tvg-id="1729259" tvg-name="PL┃ TVN RAJSKA MILOSC" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5c33b68a3c45a917.png" group-title="PL┃ TVN PLAYER",PL┃ TVN RAJSKA MILOSC
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729259_
-#EXTINF:-1 tvg-id="1729260" tvg-name="PL┃ TVN REWOLUCJE W KUCHNI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d079493c39166c0b.png" group-title="PL┃ TVN PLAYER",PL┃ TVN REWOLUCJE W KUCHNI
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729260_
-#EXTINF:-1 tvg-id="1729261" tvg-name="PL┃ TVN SERIALE O KOBIETACH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c3daffbd63ed6fb3.png" group-title="PL┃ TVN PLAYER",PL┃ TVN SERIALE O KOBIETACH
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729261_
-#EXTINF:-1 tvg-id="1729262" tvg-name="PL┃ TVN SZKOLA ZYCIA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_458ee689e4137b92.png" group-title="PL┃ TVN PLAYER",PL┃ TVN SZKOLA ZYCIA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729262_
-#EXTINF:-1 tvg-id="1729263" tvg-name="PL┃ TVN SZPITALNE HISTORIE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0f6e0449b03fe8c5.png" group-title="PL┃ TVN PLAYER",PL┃ TVN SZPITALNE HISTORIE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729263_
-#EXTINF:-1 tvg-id="1729264" tvg-name="PL┃ TVN TALK SHOW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e2397286d86eb4d4.png" group-title="PL┃ TVN PLAYER",PL┃ TVN TALK SHOW
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729264_
-#EXTINF:-1 tvg-id="1729265" tvg-name="PL┃ TVN TELENOWELE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_54e9d87db9297ee6.png" group-title="PL┃ TVN PLAYER",PL┃ TVN TELENOWELE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729265_
-#EXTINF:-1 tvg-id="1729266" tvg-name="PL┃ TVN USTERKA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_de8634f0ac47dbb9.png" group-title="PL┃ TVN PLAYER",PL┃ TVN USTERKA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729266_
-#EXTINF:-1 tvg-id="1729267" tvg-name="PL┃ TVN W DOMU" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ed6ea6e64664ab40.png" group-title="PL┃ TVN PLAYER",PL┃ TVN W DOMU
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729267_
-#EXTINF:-1 tvg-id="1729268" tvg-name="PL┃ TVN ZYCIE JAK W BAJCE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a9e880079e18f4cc.png" group-title="PL┃ TVN PLAYER",PL┃ TVN ZYCIE JAK W BAJCE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729268_
-#EXTINF:-1 tvg-id="1729281" tvg-name="PL┃ TVP FAST BARWY SZCZĘŚCIA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5a01efe8f429c81b.png" group-title="PL┃ TVP FAST",PL┃ TVP FAST BARWY SZCZĘŚCIA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729281_
-#EXTINF:-1 tvg-id="1729282" tvg-name="PL┃ TVP FAST KLAN" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1ec1590e4f8d86c5.png" group-title="PL┃ TVP FAST",PL┃ TVP FAST KLAN
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729282_
-#EXTINF:-1 tvg-id="1729283" tvg-name="PL┃ TVP FAST KRYMINAŁY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bfde3ba5a5ea7ef0.png" group-title="PL┃ TVP FAST",PL┃ TVP FAST KRYMINAŁY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729283_
-#EXTINF:-1 tvg-id="1729284" tvg-name="PL┃ TVP FAST MIŁOŚĆ" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_29f361eb391bc53f.png" group-title="PL┃ TVP FAST",PL┃ TVP FAST MIŁOŚĆ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729284_
-#EXTINF:-1 tvg-id="1729280" tvg-name="PL┃ TVP FAST NA DOBRE I NA ZLE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_90be3949b0f0e8ba.png" group-title="PL┃ TVP FAST",PL┃ TVP FAST NA DOBRE I NA ZLE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729280_
 #EXTINF:-1 tvg-id="1729285" tvg-name="PL┃ MTV POLSKA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5e05a86fbd72d0bc.png" group-title="PL┃ MUZYKA",PL┃ MTV POLSKA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1729285_
-#EXTINF:-1 tvg-id="1729335" tvg-name="PL┃ VIVA RUSSIA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a062988927daa1dc.png" group-title="PL┃ MUZYKA",PL┃ VIVA RUSSIA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729335_
-#EXTINF:-1 tvg-id="1729288" tvg-name="PL┃ MUSIC BOX" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9abd28c81064585a.png" group-title="PL┃ MUZYKA",PL┃ MUSIC BOX
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729288_
 #EXTINF:-1 tvg-id="1729289" tvg-name="PL┃ MUSIC BOX CLASSIC" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9abd28c81064585a.png" group-title="PL┃ MUZYKA",PL┃ MUSIC BOX CLASSIC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
@@ -62775,50 +62595,10 @@ http://localhost/ch/1729302_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1729303_
-#EXTINF:-1 tvg-id="1729318" tvg-name="PL┃ VEVO 70'S" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_35bb152fe84098b6.png" group-title="PL┃ MUZYKA",PL┃ VEVO 70'S
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729318_
-#EXTINF:-1 tvg-id="1729317" tvg-name="PL┃ VEVO 80'S" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_35bb152fe84098b6.png" group-title="PL┃ MUZYKA",PL┃ VEVO 80'S
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729317_
-#EXTINF:-1 tvg-id="1729316" tvg-name="PL┃ VEVO 90'S" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_35bb152fe84098b6.png" group-title="PL┃ MUZYKA",PL┃ VEVO 90'S
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729316_
-#EXTINF:-1 tvg-id="1729310" tvg-name="PL┃ VEVO COUNTRY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_35bb152fe84098b6.png" group-title="PL┃ MUZYKA",PL┃ VEVO COUNTRY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729310_
-#EXTINF:-1 tvg-id="1729313" tvg-name="PL┃ VEVO LATINOS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_35bb152fe84098b6.png" group-title="PL┃ MUZYKA",PL┃ VEVO LATINOS
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729313_
-#EXTINF:-1 tvg-id="1729311" tvg-name="PL┃ VEVO POP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_35bb152fe84098b6.png" group-title="PL┃ MUZYKA",PL┃ VEVO POP
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729311_
-#EXTINF:-1 tvg-id="1729312" tvg-name="PL┃ VEVO R&B" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_35bb152fe84098b6.png" group-title="PL┃ MUZYKA",PL┃ VEVO R&B
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729312_
-#EXTINF:-1 tvg-id="1729334" tvg-name="PL┃ KRONEHIT TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_00e8d6e8d3164769.png" group-title="PL┃ MUZYKA",PL┃ KRONEHIT TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729334_
-#EXTINF:-1 tvg-id="1729308" tvg-name="PL┃ M2O TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_52f0de77636d505d.png" group-title="PL┃ MUZYKA",PL┃ M2O TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729308_
 #EXTINF:-1 tvg-id="1729332" tvg-name="PL┃ MEZZO" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6a2f37cc7c2689ff.png" group-title="PL┃ MUZYKA",PL┃ MEZZO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1729332_
-#EXTINF:-1 tvg-id="1729306" tvg-name="PL┃ MIXTAPE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_42afff80ebb89cce.png" group-title="PL┃ MUZYKA",PL┃ MIXTAPE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729306_
 #EXTINF:-1 tvg-id="1729301" tvg-name="PL┃ STARS TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f47a0c018f1ff602.png" group-title="PL┃ MUZYKA",PL┃ STARS TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
@@ -62827,78 +62607,10 @@ http://localhost/ch/1729301_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1729307_
-#EXTINF:-1 tvg-id="1729319" tvg-name="PL┃ CLUBBING TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_13e6b7c45d26c4c5.png" group-title="PL┃ MUZYKA",PL┃ CLUBBING TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729319_
-#EXTINF:-1 tvg-id="1729320" tvg-name="PL┃ DANCE TV - BEST OF DANCE TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2903ab36d173a61e.png" group-title="PL┃ MUZYKA",PL┃ DANCE TV - BEST OF DANCE TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729320_
-#EXTINF:-1 tvg-id="1729321" tvg-name="PL┃ DANCE TV - DEEP HOUSE DISTRICT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2903ab36d173a61e.png" group-title="PL┃ MUZYKA",PL┃ DANCE TV - DEEP HOUSE DISTRICT
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729321_
-#EXTINF:-1 tvg-id="1729323" tvg-name="PL┃ DANCE TV - TECH HOUSE TERRACE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2903ab36d173a61e.png" group-title="PL┃ MUZYKA",PL┃ DANCE TV - TECH HOUSE TERRACE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729323_
-#EXTINF:-1 tvg-id="1729322" tvg-name="PL┃ DANCE TV - TECHNO WAREHOUSE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2903ab36d173a61e.png" group-title="PL┃ MUZYKA",PL┃ DANCE TV - TECHNO WAREHOUSE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729322_
-#EXTINF:-1 tvg-id="1729324" tvg-name="PL┃ DANCE TV 5" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2903ab36d173a61e.png" group-title="PL┃ MUZYKA",PL┃ DANCE TV 5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729324_
-#EXTINF:-1 tvg-id="1729325" tvg-name="PL┃ DANCE TV 6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2903ab36d173a61e.png" group-title="PL┃ MUZYKA",PL┃ DANCE TV 6
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729325_
-#EXTINF:-1 tvg-id="1729326" tvg-name="PL┃ DANCE TV 7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2903ab36d173a61e.png" group-title="PL┃ MUZYKA",PL┃ DANCE TV 7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729326_
-#EXTINF:-1 tvg-id="1729337" tvg-name="PL┃ TV REGIONALNA ZARY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9f491bec57762cc0.png" group-title="PL┃ REGIONALNE",PL┃ TV REGIONALNA ZARY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729337_
-#EXTINF:-1 tvg-id="1729349" tvg-name="PL┃ TV REGIONALNA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9f491bec57762cc0.png" group-title="PL┃ REGIONALNE",PL┃ TV REGIONALNA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729349_
-#EXTINF:-1 tvg-id="1729338" tvg-name="PL┃ SFERA TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a8668c2e22191521.png" group-title="PL┃ REGIONALNE",PL┃ SFERA TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729338_
-#EXTINF:-1 tvg-id="1729339" tvg-name="PL┃ LUBELSKA TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_34f7d3e1281f3384.png" group-title="PL┃ REGIONALNE",PL┃ LUBELSKA TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729339_
-#EXTINF:-1 tvg-id="1729340" tvg-name="PL┃ TVK STELLA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6f55d030bbadf579.png" group-title="PL┃ REGIONALNE",PL┃ TVK STELLA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729340_
-#EXTINF:-1 tvg-id="1729341" tvg-name="PL┃ TV MAZOWSZE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_71a32e6accea6ed1.png" group-title="PL┃ REGIONALNE",PL┃ TV MAZOWSZE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729341_
-#EXTINF:-1 tvg-id="1729342" tvg-name="PL┃ TV ASTA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c899650c60b5ecbe.png" group-title="PL┃ REGIONALNE",PL┃ TV ASTA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729342_
 #EXTINF:-1 tvg-id="1729343" tvg-name="PL┃ TVS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1526e2c024a85e84.png" group-title="PL┃ REGIONALNE",PL┃ TVS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1729343_
-#EXTINF:-1 tvg-id="1729344" tvg-name="PL┃ TWOJA TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fe655824b1a79d12.png" group-title="PL┃ REGIONALNE",PL┃ TWOJA TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729344_
-#EXTINF:-1 tvg-id="1729346" tvg-name="PL┃ TV JASLO" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3185707200533d9b.png" group-title="PL┃ REGIONALNE",PL┃ TV JASLO
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729346_
 #EXTINF:-1 tvg-id="1729347" tvg-name="PL┃ TV KUJAWY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_34c883935b364a56.png" group-title="PL┃ REGIONALNE",PL┃ TV KUJAWY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
@@ -62915,14 +62627,6 @@ http://localhost/ch/1729350_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
 http://localhost/ch/1729351_
-#EXTINF:-1 tvg-id="1729352" tvg-name="PL┃ TVT ZGORZELEC" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_068cda1def133cf2.png" group-title="PL┃ REGIONALNE",PL┃ TVT ZGORZELEC
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729352_
-#EXTINF:-1 tvg-id="1729353" tvg-name="PL┃ WTK" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4636a5be02a28cbc.png" group-title="PL┃ REGIONALNE",PL┃ WTK
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
-#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
-http://localhost/ch/1729353_
 #EXTINF:-1 tvg-id="1729354" tvg-name="PL┃ TVP WILNO" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c87c7e864c68cab2.png" group-title="PL┃ REGIONALNE",PL┃ TVP WILNO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stalker/
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:4D:62
